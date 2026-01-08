@@ -1,0 +1,63 @@
+/* AboutUs.css */
+
+.about-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 3rem 1rem;
+  font-family: 'Arial', sans-serif;
+}
+
+.about-container h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #5a3e2b;
+  margin-bottom: 1rem;
+}
+
+.about-container p {
+  text-align: center;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #8c6b4d;
+  max-width: 800px;
+  margin: 0 auto 1.5rem auto;
+}
+
+.brand-details h3 {
+  color: #5a3e2b;
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.brand-details p, .brand-details ul {
+  text-align: center;
+  color: #8c6b4d;
+  font-size: 1rem;
+  max-width: 850px;
+  margin: 0 auto 1rem auto;
+}
+
+.brand-details ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.mission-vision {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.mission, .vision {
+  background-color: #fff2e6;
+  padding: 1.5rem;
+  border-radius: 12px;
+  color: #5a3e2b;
+  text-align: center;
+}
+
+.mission h3, .vision h3 {
+  margin-top: 0;
+}

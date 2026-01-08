@@ -1,0 +1,166 @@
+
+/* RESET */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* NAVBAR */
+/* .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+} */
+ /* NAVBAR – FULL WIDTH BACKGROUND */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  background-color: #f4efe9; /* soft wood / beige */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 18px 60px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+
+
+/* LOGO */
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #7a4a2e;
+}
+
+/* NAV LINKS */
+.nav-links {
+  list-style: none;   /* ❌ remove bullets */
+  display: flex;
+  gap: 18px;
+  
+}
+
+/* NAV BUTTON STYLE */
+.nav-btn {
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 15px;
+  color: #333;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  background-color: #7a4a2e;
+  color: white;
+}
+
+/* CART BUTTON */
+.cart-btn {
+  padding: 8px 12px;
+  border-radius: 50%;
+  color: #333;
+  font-size: 18px;
+}
+
+.cart-btn:hover {
+  background-color: #7a4a2e;
+  color: white;
+}
+
+
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #7a4a2e;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+
+.cart-icon {
+  font-size: 20px;
+}
+
+/* HOME HERO */
+.home {
+  height: 90vh;
+  background-image: url("https://images.unsplash.com/photo-1505691938895-1758d7feb511");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero-overlay {
+  height: 100%;
+  width: 100%;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  margin-left: 80px;
+  color: #fff;
+  max-width: 500px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #eaeaea;
+}
+
+/* BUTTON */
+.shop-btn {
+  padding: 14px 32px;
+  background-color: #7a4a2e;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.shop-btn:hover {
+  background-color: #5e3821;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+.product-card img {
+  width: 100%;
+  height: 220px;
+
+  object-fit: contain;   /* 🔥 THIS IS THE KEY */
+  background-color: #f8f8f8;
+
+  padding: 10px;
+}
